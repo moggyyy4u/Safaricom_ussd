@@ -1,4 +1,4 @@
-# Safaricom USSD Simulation 📱
+# Safaricom USSD Simulation
 
 This project simulates a **Safaricom USSD menu** (like `*544#`) using Python.  
 It provides a simple terminal-based interface where users can navigate through menus and select options.
